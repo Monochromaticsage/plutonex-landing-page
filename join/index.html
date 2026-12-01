@@ -15,7 +15,7 @@
   --glow:rgba(242,196,92,.55); --glow-soft:rgba(242,196,92,.22);
   --purple:#4B2A86; --purple-mid:#3A1F6E; --purple-deep:#1E0F3D; --night:#140A2B;
   --lilac:#E7DEF7; --ink:#1A1426; --muted:#5A5366; --ivory:#FFFCF5; --line:#EEE3C8;
-  --gold-text:linear-gradient(180deg,#FFE7A3 0%,#F2C45C 38%,#C8952E 70%,#8E641A 100%);
+  --gold-text:linear-gradient(180deg,#E8BC55 0%,#C8952E 45%,#8E641A 100%);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -226,6 +226,7 @@ footer .wrap{display:flex;flex-direction:column;gap:10px;align-items:center}
 .mtm .card h3{color:#fff}
 .mtm-quote{margin:56px auto 0;max-width:760px;text-align:center;font-family:"Playfair Display",serif;font-style:italic;font-size:clamp(24px,3vw,32px);line-height:1.35;color:#fff}
 .founder.after-mtm{padding-top:88px}
+
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
   .rv{opacity:1;transform:none}
@@ -268,6 +269,34 @@ footer .wrap{display:flex;flex-direction:column;gap:10px;align-items:center}
 @media (max-width:480px){.formula{grid-template-columns:1fr}.v span{font-size:19px;letter-spacing:.03em}.v{padding:24px 14px}}
 .v{min-width:0}
 .dark{overflow:hidden}
+
+/* ===== All-white theme: every section light, gold and purple as accents ===== */
+body{background:#FFFFFF}
+.dark{background:linear-gradient(180deg,#FFFDF8 0%,#FBF5E8 100%);color:var(--ink);border-top:1px solid rgba(200,149,46,.18);border-bottom:1px solid rgba(200,149,46,.18)}
+.dark .eyebrow{color:var(--gold-lo)}
+.dark .lead,.dark .micro{color:var(--muted)}
+.dark .net{opacity:.4}
+.ticker{background:#FFFFFF;border-top:1px solid rgba(200,149,46,.45);border-bottom:1px solid rgba(200,149,46,.45);box-shadow:0 0 22px rgba(212,165,60,.15)}
+.chip{background:#FFFFFF;color:var(--ink)}
+.root{background:#FFFFFF}
+.root svg{color:var(--gold)}
+.path.alt{background:#FFFFFF;color:var(--ink)}
+.path.alt .muted,.path.alt li{color:var(--muted)}
+.mtm .card{background:#FFFFFF;color:var(--ink)}
+.mtm .card h3{color:var(--ink)}
+.mtm .card .micro{color:var(--muted)}
+.mtm-quote{color:var(--ink)}
+.t{background:#FFFFFF;color:var(--ink)}
+.who small{color:var(--muted)}
+.rvideo{background:linear-gradient(180deg,#FFFFFF 0%,#F6EFDF 100%)}
+.rph{color:var(--ink)}.rph small{color:var(--muted)}
+.rlist li{color:var(--muted)}
+.final p,.final .micro{color:var(--muted)}
+.crown-big,.crown-final,.crown-hero{filter:drop-shadow(0 8px 18px rgba(142,100,26,.35))}
+.wordmark{filter:drop-shadow(0 6px 14px rgba(142,100,26,.25))}
+footer{background:#FBF7EE;color:var(--muted);border-top:1px solid rgba(200,149,46,.35)}
+.sticky{background:rgba(255,255,255,.95);border-top:1px solid rgba(200,149,46,.45);box-shadow:0 -6px 24px rgba(60,30,110,.08)}
+.video.has-video{background:#F6EFDF}
 </style>
 </head>
 <body>
@@ -426,14 +455,14 @@ footer .wrap{display:flex;flex-direction:column;gap:10px;align-items:center}
     <img class="crown-hero" src="crown.png" alt="Gold crown">
     <div>
       <div class="wordmark gold-text">PLUTONEX</div>
-      <div style="color:var(--lilac);font-size:18px;margin-top:10px">(PLOO-toh-nex)</div>
+      <div style="color:var(--purple);font-size:18px;margin-top:10px">(PLOO-toh-nex)</div>
     </div>
     <div class="roots">
       <div class="root glow"><img class="crown-root" src="crown-sm.png" alt=""><b class="gold-text">PLUTUS</b><span class="micro">The Greek god of wealth</span></div>
       <div class="root glow"><img class="crown-root" src="nexus.png" alt=""><b class="gold-text">NEXUS</b><span class="micro">The central connection</span></div>
     </div>
     <div class="rule"><i class="spark"></i></div>
-    <p class="lead center" style="font-family:'Playfair Display',serif;font-size:22px;font-style:italic;color:#fff">Wealth, built through connection. A network of wealth creators growing together and rising together.</p>
+    <p class="lead center" style="font-family:'Playfair Display',serif;font-size:22px;font-style:italic;color:var(--purple)">Wealth, built through connection. A network of wealth creators growing together and rising together.</p>
   </div>
 </section>
 
