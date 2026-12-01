@@ -1,0 +1,23 @@
+# Netlify settings for the Team Plutonex landing page
+[build]
+  publish = "."
+
+# Until the main website exists, send the homepage to the landing page
+[[redirects]]
+  from = "/"
+  to = "/join/"
+  status = 302
+
+[[redirects]]
+  from = "/join"
+  to = "/join/"
+  status = 301
+
+[[headers]]
+  for = "/join/*.png"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+[[headers]]
+  for = "/join/video/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"

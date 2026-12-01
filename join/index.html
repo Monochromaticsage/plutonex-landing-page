@@ -1,0 +1,630 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Team Plutonex</title>
+<meta name="description" content="Learn a freelancing skill, build a second income stream, and grow with a team that shows you how. One Network. Infinite Wealth.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap">
+<style>
+:root{
+  --gold:#D4A53C; --gold-hi:#F6D27A; --gold-lo:#9A6E1E; --gold-soft:#FBF3DF;
+  --glow:rgba(242,196,92,.55); --glow-soft:rgba(242,196,92,.22);
+  --purple:#4B2A86; --purple-mid:#3A1F6E; --purple-deep:#1E0F3D; --night:#140A2B;
+  --lilac:#E7DEF7; --ink:#1A1426; --muted:#5A5366; --ivory:#FFFCF5; --line:#EEE3C8;
+  --gold-text:linear-gradient(180deg,#FFE7A3 0%,#F2C45C 38%,#C8952E 70%,#8E641A 100%);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ivory);color:var(--ink);font-family:Manrope,system-ui,sans-serif;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:600;margin:0;line-height:1.12}
+p{margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px;position:relative}
+section{padding:88px 0;position:relative}
+.gold-text{background:var(--gold-text);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cinzel{font-family:Cinzel,serif}
+.eyebrow{font-family:Cinzel,serif;font-size:13px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-lo);display:inline-flex;align-items:center;gap:12px}
+.eyebrow::before,.eyebrow::after{content:"";width:28px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.eyebrow::after{background:linear-gradient(90deg,var(--gold),transparent)}
+.dark .eyebrow{color:var(--gold-hi)}
+.h2{font-size:clamp(32px,4.4vw,50px)}
+.lead{font-size:18px;color:var(--muted);max-width:640px}
+.dark .lead{color:#D9CFEE}
+.head{display:flex;flex-direction:column;gap:16px;margin-bottom:48px}
+.center{text-align:center;align-items:center;margin-left:auto;margin-right:auto}
+.ph{background:rgba(242,196,92,.22);border-radius:4px;padding:0 4px}
+.spark{display:inline-block;width:14px;height:14px;background:var(--gold);clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);filter:drop-shadow(0 0 6px var(--glow))}
+.rule{display:flex;align-items:center;gap:14px;justify-content:center;margin:4px auto}
+.rule::before,.rule::after{content:"";height:1px;width:min(140px,25vw);background:linear-gradient(90deg,transparent,var(--gold))}
+.rule::after{background:linear-gradient(90deg,var(--gold),transparent)}
+
+/* dark sections */
+.dark{background:radial-gradient(120% 90% at 50% 0%,#3B1F72 0%,var(--purple-deep) 55%,var(--night) 100%);color:#fff}
+
+/* glowing borders */
+.glow{border:1px solid rgba(242,196,92,.6);box-shadow:0 0 0 1px rgba(242,196,92,.12),0 0 22px var(--glow-soft),inset 0 0 22px rgba(242,196,92,.06)}
+@property --ang{syntax:"<angle>";inherits:false;initial-value:0deg}
+.ring{position:relative;isolation:isolate}
+.ring::before{content:"";position:absolute;inset:-1.5px;border-radius:inherit;padding:1.5px;background:conic-gradient(from var(--ang),rgba(242,196,92,.15),#FFE7A3,rgba(242,196,92,.15) 30%,rgba(242,196,92,.15) 60%,#F2C45C,rgba(242,196,92,.15));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:spin 6s linear infinite;z-index:-1}
+.ring::after{content:"";position:absolute;inset:-1px;border-radius:inherit;box-shadow:0 0 30px var(--glow-soft);z-index:-2;pointer-events:none}
+@keyframes spin{to{--ang:360deg}}
+
+/* buttons */
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 28px;border-radius:999px;font-family:Manrope,sans-serif;font-weight:700;font-size:17px;text-decoration:none;cursor:pointer;transition:transform .15s, box-shadow .2s;color:#2A1606;background:linear-gradient(180deg,#FFE7A3 0%,#F2C45C 45%,#D29E37 100%);border:1px solid #FFE7A3;box-shadow:0 0 0 1px rgba(154,110,30,.35),0 0 26px rgba(242,196,92,.55),0 10px 24px -10px rgba(154,110,30,.8),inset 0 1px 0 rgba(255,255,255,.7)}
+.btn:hover{transform:translateY(-1px);box-shadow:0 0 0 1px rgba(154,110,30,.35),0 0 40px rgba(242,196,92,.8),0 14px 30px -10px rgba(154,110,30,.8),inset 0 1px 0 rgba(255,255,255,.7)}
+.btn:active{transform:scale(.98)}
+.btn::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.55) 45%,transparent 60%);background-size:250% 100%;animation:shine 3.6s ease-in-out infinite;pointer-events:none}
+@keyframes shine{0%,60%{background-position:150% 0}100%{background-position:-60% 0}}
+.btn-purple{color:#fff;background:linear-gradient(180deg,#6A3FB5 0%,#4B2A86 60%,#3A1F6E 100%);border:1px solid rgba(242,196,92,.75);box-shadow:0 0 0 1px rgba(242,196,92,.2),0 0 24px rgba(242,196,92,.35),0 10px 24px -12px rgba(30,15,61,.9)}
+.btn-purple:hover{box-shadow:0 0 0 1px rgba(242,196,92,.35),0 0 38px rgba(242,196,92,.6),0 14px 30px -12px rgba(30,15,61,.9)}
+.btn svg{flex:none}
+.micro{font-size:14px;color:var(--muted)}
+.dark .micro{color:#BFB2DA}
+
+/* top bar */
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid rgba(200,149,46,.35);box-shadow:0 2px 18px rgba(60,30,110,.06)}
+.gold-deep{background:linear-gradient(180deg,#E3B54F 0%,#C8952E 45%,#8E641A 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:70px;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;font-family:Cinzel,serif;font-weight:800;font-size:22px;letter-spacing:.16em;text-decoration:none}
+.logo svg{color:var(--gold-hi);filter:drop-shadow(0 0 6px var(--glow))}
+.top .btn{min-height:44px;padding:0 18px;font-size:15px}
+
+/* hero */
+.hero{padding:72px 0 96px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(40px,5.8vw,70px);letter-spacing:-.005em}
+.hero h1 em{font-style:italic}
+.hero-copy{display:flex;flex-direction:column;gap:24px;position:relative;z-index:1}
+.hero-cta{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.net{position:absolute;pointer-events:none;opacity:.55}
+.net.tl{top:-30px;left:-60px;width:340px}
+.net.br{bottom:-40px;right:-60px;width:380px;transform:rotate(180deg)}
+.video{aspect-ratio:9/14;max-height:600px;width:100%;border-radius:28px;background:radial-gradient(90% 70% at 50% 30%,#5B34A0 0%,#2A1557 70%,#1A0C38 100%);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;padding:28px;z-index:1}
+.play{width:84px;height:84px;border-radius:50%;background:linear-gradient(180deg,#FFE7A3,#D29E37);display:grid;place-items:center;box-shadow:0 0 0 10px rgba(242,196,92,.15),0 0 50px rgba(242,196,92,.7);animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 18px rgba(242,196,92,.06),0 0 70px rgba(242,196,92,.9)}}
+.video b{font-family:"Playfair Display",serif;font-size:24px;font-weight:600}
+.video small{opacity:.8;font-size:14px}
+
+/* trust strip */
+.strip{background:var(--night);border-top:1px solid rgba(242,196,92,.4);border-bottom:1px solid rgba(242,196,92,.4);box-shadow:0 0 24px rgba(242,196,92,.15);padding:20px 0;color:#F3EAD2}
+.strip .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 40px;font-weight:600;font-size:15px}
+.strip span{display:flex;align-items:center;gap:10px}
+.strip .spark{width:11px;height:11px}
+
+/* pain */
+.pain{max-width:780px;margin:0 auto;text-align:center;display:flex;flex-direction:column;gap:22px;align-items:center}
+.pain .quote{font-family:"Playfair Display",serif;font-style:italic;font-size:clamp(28px,3.6vw,42px);line-height:1.25}
+
+/* teach grid */
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.card{background:#fff;border-radius:22px;padding:30px;display:flex;flex-direction:column;gap:12px;transition:transform .2s, box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 0 0 1px rgba(242,196,92,.25),0 0 34px rgba(242,196,92,.4)}
+.num{width:46px;height:46px;border-radius:14px;background:linear-gradient(180deg,#FFE7A3,#D29E37);color:#2A1606;font-weight:700;display:grid;place-items:center;font-family:Cinzel,serif;font-size:20px;box-shadow:0 0 18px rgba(242,196,92,.55)}
+.card h3{font-size:23px}
+.tag{font-family:Cinzel,serif;font-size:12px;font-weight:700;color:var(--purple);letter-spacing:.14em}
+
+/* skills */
+.chips{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.chip{background:rgba(255,255,255,.04);border-radius:999px;padding:11px 20px;font-weight:600;font-size:15px;color:#F7EFD9}
+
+/* paths */
+.path-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.path{border-radius:28px;padding:38px;display:flex;flex-direction:column;gap:20px;background:#fff}
+.path.alt{background:radial-gradient(100% 80% at 50% 0%,#4A2A86 0%,#24114A 100%);color:#fff}
+.path.alt .muted,.path.alt li{color:#E2D8F4}
+.path .badge{align-self:flex-start;font-family:Cinzel,serif;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;padding:7px 14px;border-radius:999px;background:var(--gold-soft);color:var(--gold-lo);border:1px solid rgba(212,165,60,.5)}
+.path h3{font-size:32px}
+.path h4{margin:0;font-family:Cinzel,serif;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.path ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:9px}
+.path li{padding-left:28px;position:relative;color:var(--muted)}
+.path li::before{content:"";position:absolute;left:2px;top:7px;width:12px;height:12px;background:var(--gold);clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)}
+.path .btn{margin-top:auto}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.step{padding:30px;background:#fff;border-radius:22px;display:flex;flex-direction:column;gap:10px;position:relative}
+.step .n{font-family:Cinzel,serif;font-size:44px;font-weight:700;line-height:1}
+.step b{font-family:"Playfair Display",serif;font-size:22px;font-weight:600}
+
+/* name */
+.name-box{max-width:840px;margin:0 auto;text-align:center;display:flex;flex-direction:column;gap:26px;align-items:center}
+.wordmark{font-family:Cinzel,serif;font-weight:800;font-size:clamp(46px,9vw,96px);letter-spacing:.04em;line-height:1;filter:drop-shadow(0 0 22px rgba(242,196,92,.45))}
+.roots{display:flex;flex-wrap:wrap;justify-content:center;gap:28px}
+.root{display:flex;flex-direction:column;align-items:center;gap:8px;padding:28px 34px;border-radius:22px;background:rgba(255,255,255,.04);min-width:240px}
+.root svg{color:var(--gold-hi);filter:drop-shadow(0 0 10px var(--glow))}
+.root b{font-family:Cinzel,serif;font-size:30px;font-weight:700}
+
+/* founder */
+.founder .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:center}
+.photo{aspect-ratio:4/5;border-radius:28px;background:linear-gradient(160deg,#FFF7E3,#F4E3BA);display:grid;place-items:center;color:var(--gold-lo);font-family:Cinzel,serif;font-weight:700;letter-spacing:.1em;text-align:center;padding:20px}
+.photo{padding:0;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;border-radius:inherit;display:block}
+.crown-logo{height:26px;width:auto;filter:drop-shadow(0 0 6px rgba(242,196,92,.6))}
+.crown-hero{width:min(220px,55vw);height:auto;filter:drop-shadow(0 0 26px rgba(242,196,92,.55))}
+.crown-final{width:120px;height:auto;filter:drop-shadow(0 0 22px rgba(242,196,92,.6))}
+.crown-root{height:44px;width:auto;filter:drop-shadow(0 0 10px rgba(242,196,92,.6))}
+.founder-copy{display:flex;flex-direction:column;gap:18px}
+.pills{display:flex;flex-wrap:wrap;gap:10px}
+.pill{background:#fff;border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600}
+
+/* testimonials */
+.tgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+.t{background:rgba(255,255,255,.05);border-radius:22px;padding:30px;display:flex;flex-direction:column;gap:20px;color:#F3ECFB}
+.t .stars{color:var(--gold-hi);letter-spacing:4px;filter:drop-shadow(0 0 6px var(--glow))}
+.who{display:flex;align-items:center;gap:12px}
+.av{width:46px;height:46px;border-radius:50%;background:linear-gradient(180deg,#FFE7A3,#D29E37);color:#2A1606;display:grid;place-items:center;font-weight:700;font-family:Cinzel,serif}
+.who small{display:block;color:#BFB2DA;font-size:14px}
+
+/* faq */
+.faq{max-width:780px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+details{background:#fff;border-radius:18px;padding:0 24px;border:1px solid var(--line);transition:box-shadow .2s,border-color .2s}
+details[open]{border-color:rgba(212,165,60,.7);box-shadow:0 0 26px rgba(242,196,92,.3)}
+summary{cursor:pointer;list-style:none;padding:20px 0;font-weight:700;font-size:18px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--gold);font-size:26px;line-height:1;font-weight:500}
+details[open] summary::after{content:"\2212"}
+details p{padding:0 0 22px;color:var(--muted)}
+
+/* final */
+.final{text-align:center;overflow:hidden}
+.final .wrap{display:flex;flex-direction:column;align-items:center;gap:22px;max-width:760px}
+.final h2{font-size:clamp(34px,5vw,58px)}
+.final p{color:#DCD2EF;font-size:18px}
+.crown-big{color:var(--gold-hi);filter:drop-shadow(0 0 16px var(--glow))}
+
+footer{background:var(--night);color:#BFB2DA;padding:44px 0 130px;font-size:14px;text-align:center;border-top:1px solid rgba(242,196,92,.3)}
+footer .wrap{display:flex;flex-direction:column;gap:10px;align-items:center}
+
+/* sticky mobile CTA */
+.sticky{position:fixed;left:0;right:0;bottom:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(20,10,43,.92);border-top:1px solid rgba(242,196,92,.45);box-shadow:0 -6px 24px rgba(242,196,92,.15);display:none;z-index:30;backdrop-filter:blur(10px)}
+.sticky .btn{width:100%}
+
+/* reveal on scroll */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease, transform .7s ease}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:860px){
+  section{padding:64px 0}
+  .hero{padding:44px 0 64px}
+  .hero .wrap,.founder .wrap,.path-grid{grid-template-columns:1fr}
+  .hero .wrap{gap:40px}
+  .video{max-height:470px}
+  .top .btn span{display:none}
+  .sticky{display:block}
+  .path{padding:28px}
+  .eyebrow{letter-spacing:.14em;font-size:12px;gap:8px}
+  .eyebrow::before,.eyebrow::after{width:16px}
+  .net.tl{width:240px}
+  .net.br{width:260px}
+}
+.sticky .btn{white-space:nowrap}
+@media (max-width:360px){.sticky .btn{font-size:15px;padding:0 16px}.btn{padding:0 20px}}
+@media (max-height:500px) and (orientation:landscape){.sticky{display:none!important}footer{padding-bottom:44px}.hero{padding:32px 0 48px}}
+
+/* results */
+/* results video */
+.results-feature{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:56px;align-items:center;justify-content:center;max-width:960px;margin:0 auto}
+.rvideo{aspect-ratio:9/16;border-radius:24px;background:radial-gradient(90% 70% at 50% 30%,#5B34A0 0%,#2A1557 70%,#1A0C38 100%);width:100%}
+.rvideo video{width:100%;height:100%;object-fit:cover;display:block;background:#000;border-radius:inherit}
+.rph{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:#F3EAD2;text-align:center;padding:16px}
+.rph b{font-family:Cinzel,serif;letter-spacing:.12em;font-size:18px}
+.rph small{color:#BFB2DA;font-size:14px}
+.rplay{width:84px;height:84px;border-radius:50%;display:grid;place-items:center;margin-bottom:8px;background:linear-gradient(180deg,#FFE7A3,#D29E37);box-shadow:0 0 0 10px rgba(242,196,92,.15),0 0 50px rgba(242,196,92,.7);animation:pulse 2.4s ease-in-out infinite}
+.rplay::after{content:"";border-left:20px solid #2A1606;border-top:12px solid transparent;border-bottom:12px solid transparent;margin-left:5px}
+.rlist{display:flex;flex-direction:column;gap:20px}
+.rlist h3{font-size:30px}
+.rlist ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px}
+.rlist li{padding-left:28px;position:relative;color:#E2D8F4}
+.rlist li::before{content:"";position:absolute;left:2px;top:7px;width:12px;height:12px;background:var(--gold);clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)}
+.rlist .btn{align-self:flex-start}
+@media (max-width:860px){.results-feature{grid-template-columns:1fr;gap:32px}.rvideo{max-width:380px;margin:0 auto}}
+.mtm .card{background:rgba(255,255,255,.05);color:#fff}
+.mtm .card .micro{color:#D9CFEE}
+.mtm .card h3{color:#fff}
+.mtm-quote{margin:56px auto 0;max-width:760px;text-align:center;font-family:"Playfair Display",serif;font-style:italic;font-size:clamp(24px,3vw,32px);line-height:1.35;color:#fff}
+.founder.after-mtm{padding-top:88px}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .rv{opacity:1;transform:none}
+}
+
+/* free badge */
+.hero-light{background:radial-gradient(110% 80% at 75% 15%,#FFFFFF 0%,#FDFBF6 55%,#F5EDDB 100%);color:var(--ink)}
+.hero-light .lead{color:var(--muted)}
+.hero-light .micro{color:var(--muted)}
+.hero-light .free-badge{background:#FFF8E6;color:#6B4A12}
+.hero-light .net{opacity:.45}
+.video.has-video{padding:0;aspect-ratio:9/16;max-height:640px;background:#120827}
+.video.has-video video{width:100%;height:100%;object-fit:cover;border-radius:inherit;display:block}
+.free-badge{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border-radius:999px;background:rgba(255,255,255,.05);color:#FBEFCF;font-weight:600;font-size:14px}
+.free-badge .spark{width:11px;height:11px}
+/* ticker */
+.ticker{background:var(--night);border-top:1px solid rgba(242,196,92,.4);border-bottom:1px solid rgba(242,196,92,.4);box-shadow:0 0 24px rgba(242,196,92,.15);overflow:hidden;padding:16px 0}
+.track{display:flex;align-items:center;gap:28px;width:max-content;animation:marq 32s linear infinite}
+.track span{font-family:Cinzel,serif;font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:15px;white-space:nowrap;background:var(--gold-text);-webkit-background-clip:text;background-clip:text;color:transparent}
+.track .spark{width:10px;height:10px;flex:none}
+@keyframes marq{to{transform:translateX(-50%)}}
+/* formula */
+.formula{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;position:relative}
+.f{background:#fff;border-radius:22px;padding:30px 26px;display:flex;flex-direction:column;gap:10px;position:relative}
+.fn{font-family:Cinzel,serif;font-weight:800;font-size:46px;line-height:1}
+.f h3{font-family:Cinzel,serif;font-size:24px;font-weight:700;letter-spacing:.06em}
+/* free box */
+.free-box{max-width:780px;margin:0 auto;text-align:center;display:flex;flex-direction:column;gap:20px;align-items:center}
+/* values */
+.values{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line)}
+.v{padding:30px 24px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.v:last-child{border-right:0}
+.v span{font-size:24px;font-weight:700;letter-spacing:.06em}
+@media (max-width:860px){
+  .formula{grid-template-columns:1fr 1fr}
+  .values{grid-template-columns:1fr 1fr}
+  .v:nth-child(2){border-right:0}
+  .v{border-bottom:1px solid var(--line)}
+}
+@media (max-width:480px){.formula{grid-template-columns:1fr}.v span{font-size:19px;letter-spacing:.03em}.v{padding:24px 14px}}
+.v{min-width:0}
+.dark{overflow:hidden}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs><radialGradient id="dot" cx="35%" cy="35%" r="65%"><stop offset="0" stop-color="#FFF1C4"/><stop offset=".5" stop-color="#F2C45C"/><stop offset="1" stop-color="#9A6E1E"/></radialGradient></defs>
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3Z"/></symbol>
+  <symbol id="crown" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M3 18h18M4 16 3 7l5 4 4-7 4 7 5-4-1 9z"/><circle cx="12" cy="4" r="1.1" fill="currentColor"/><circle cx="3" cy="7" r="1" fill="currentColor"/><circle cx="21" cy="7" r="1" fill="currentColor"/></symbol>
+  <symbol id="nexus" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="3" fill="currentColor"/><circle cx="4" cy="5" r="1.8"/><circle cx="20" cy="5" r="1.8"/><circle cx="4" cy="19" r="1.8"/><circle cx="20" cy="19" r="1.8"/><path d="M5.4 6.3 9.8 10M18.6 6.3 14.2 10M5.4 17.7 9.8 14M18.6 17.7 14.2 14"/></g></symbol>
+  <symbol id="net" viewBox="0 0 340 240"><g fill="none" stroke="#F2C45C" stroke-width="1.2" opacity=".8"><path d="M0 60 C80 40 120 120 200 90 S320 40 340 10"/><path d="M20 0 C60 80 40 160 120 200 S260 230 300 240"/><path d="M0 150 C90 130 150 60 250 30"/></g><g fill="url(#dot)"><circle cx="58" cy="52" r="9"/><circle cx="200" cy="90" r="7"/><circle cx="120" cy="200" r="8"/><circle cx="250" cy="30" r="6"/><circle cx="30" cy="140" r="5"/><circle cx="300" cy="238" r="5"/></g></symbol>
+</svg>
+
+<!-- Top bar: logo + one action, no menu -->
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Team Plutonex"><img class="crown-logo" src="crown-sm.png" alt=""><span class="gold-deep">PLUTONEX</span></a>
+    <a class="btn" data-wa="general" href="#"><svg width="20" height="20"><use href="#wa"/></svg><span>Chat with Sage</span></a>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero hero-light" id="top">
+  <svg class="net tl" aria-hidden="true"><use href="#net"/></svg>
+  <svg class="net br" aria-hidden="true"><use href="#net"/></svg>
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="free-badge glow"><i class="spark"></i>Earn while you learn. No experience needed.</span>
+      <h1>Every crown is <em class="gold-deep">built,</em> not given.</h1>
+      <p class="lead">Team Plutonex is a community of young Africans learning skills that pay online, then turning that income into lasting wealth through network marketing. We train you, mentor you and grow with you, one step at a time.</p>
+      <div class="hero-cta">
+        <a class="btn" data-wa="general" href="#"><svg width="22" height="22"><use href="#wa"/></svg>Start my journey</a>
+        <span class="micro">Ask anything first. Decide when you're ready.</span>
+      </div>
+    </div>
+    <div class="video ring has-video">
+      <video src="video/plutonex-intro.mp4" poster="video/poster.jpg" controls playsinline preload="metadata" aria-label="A message from Sage, Team Plutonex"></video>
+    </div>
+  </div>
+</section>
+
+<!-- Moving ticker -->
+<div class="ticker" aria-hidden="true">
+  <div class="track">
+    <span>One Network</span><i class="spark"></i><span>Infinite Wealth</span><i class="spark"></i><span>Earn While You Learn</span><i class="spark"></i><span>Skills That Pay</span><i class="spark"></i><span>Personal Mentorship</span><i class="spark"></i><span>Growing Together</span><i class="spark"></i><span>Rising Together</span><i class="spark"></i>
+    <span>One Network</span><i class="spark"></i><span>Infinite Wealth</span><i class="spark"></i><span>Earn While You Learn</span><i class="spark"></i><span>Skills That Pay</span><i class="spark"></i><span>Personal Mentorship</span><i class="spark"></i><span>Growing Together</span><i class="spark"></i><span>Rising Together</span><i class="spark"></i>
+  </div>
+</div>
+
+<!-- Problem -->
+<section>
+  <div class="wrap pain rv">
+    <div class="eyebrow">Be honest with yourself</div>
+    <p class="quote">You have the drive. What you've been missing is the roadmap, and the right room.</p>
+    <div class="rule"><i class="spark"></i></div>
+    <p class="lead center">Scrolling through other people's wins. Starting things and stopping. Watching another year pass with the same income. It's not a talent problem. Most people simply never get a clear plan, a real skill and a team that checks on them. Plutonex gives you all three.</p>
+  </div>
+</section>
+
+<!-- The formula -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="head center rv">
+      <div class="eyebrow">The Plutonex Formula</div>
+      <h2 class="h2">Four steps from <span class="gold-text">where you are</span> to where you want to be</h2>
+    </div>
+    <div class="formula">
+      <div class="f glow rv"><span class="fn gold-text">01</span><h3>Skill</h3><p class="micro">Learn one digital skill that businesses pay for, taught in plain language.</p></div>
+      <div class="f glow rv"><span class="fn gold-text">02</span><h3>Income</h3><p class="micro">Land your first clients and start earning online, with guidance at every step.</p></div>
+      <div class="f glow rv"><span class="fn gold-text">03</span><h3>Network</h3><p class="micro">Use what you earn to build a network marketing business alongside your team.</p></div>
+      <div class="f glow rv"><span class="fn gold-text">04</span><h3>Wealth</h3><p class="micro">Grow two income streams that keep working for you, and lift others as you rise.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Skills -->
+<section class="dark">
+  <div class="wrap">
+    <div class="head center rv">
+      <div class="eyebrow">Skills you can master</div>
+      <h2 class="h2">Learn what the market <span class="gold-text">is paying for</span></h2>
+      <p class="lead center">Pick one, go deep, get paid. We'll help you choose the right one for you.</p>
+    </div>
+    <div class="chips rv">
+      <span class="chip glow">AI Automation</span><span class="chip glow">n8n</span><span class="chip glow">Zapier</span><span class="chip glow">Upwork profile and proposals</span><span class="chip glow">Virtual Assistance</span><span class="chip glow">Social Media Management</span><span class="chip glow">Canva Design</span><span class="chip glow">Video Editing</span><span class="chip glow">AI Video</span><span class="chip glow">Website Design</span>
+    </div>
+  </div>
+</section>
+
+<!-- Two routes -->
+<section id="paths">
+  <div class="wrap">
+    <div class="head center rv">
+      <div class="eyebrow">Where are you starting from?</div>
+      <h2 class="h2">Pick the route that fits <span class="gold-text">your life today</span></h2>
+      <p class="lead center">There's no wrong place to start. Tap the route that sounds like you and I'll know exactly how to help.</p>
+    </div>
+    <div class="path-grid">
+      <div class="path glow rv">
+        <span class="badge">Route 1</span>
+        <h3>Learn and Earn</h3>
+        <p class="muted">You're not earning yet, or not enough. We start with a skill.</p>
+        <h4>This is you if</h4>
+        <ul><li>You're a student or just finished school</li><li>Your salary doesn't stretch to month end</li><li>You're at home and want something of your own</li><li>You're ready to learn but don't know where to start</li></ul>
+        <h4>Your first steps</h4>
+        <ul><li>Choose a skill and start your training</li><li>Build a profile that clients notice</li><li>Win your first paid job with our help</li><li>Grow into the business once you're earning</li></ul>
+        <a class="btn btn-purple" data-wa="builder" href="#"><svg width="22" height="22"><use href="#wa"/></svg>I'm starting with Learn and Earn</a>
+      </div>
+      <div class="path alt ring rv">
+        <span class="badge">Route 2</span>
+        <h3>Grow and Multiply</h3>
+        <p class="muted">You already earn. Now you want your money and time to do more.</p>
+        <h4>This is you if</h4>
+        <ul><li>You have a job, business or steady clients</li><li>You want a second stream of income</li><li>You're tired of one source carrying everything</li><li>You're ready to build something that lasts</li></ul>
+        <h4>Your first steps</h4>
+        <ul><li>Get a clear plan on our intro call</li><li>Start building the business right away</li><li>Plug into training and mentorship</li><li>Grow your own team with our support</li></ul>
+        <a class="btn" data-wa="accelerator" href="#"><svg width="22" height="22"><use href="#wa"/></svg>I'm ready to Grow and Multiply</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Built for beginners -->
+<section class="dark" style="overflow:hidden">
+  <svg class="net tl" aria-hidden="true"><use href="#net"/></svg>
+  <div class="wrap free-box rv">
+    <img class="crown-final" src="crown.png" alt="">
+    <div class="eyebrow">Built for beginners</div>
+    <h2 class="h2">You don't need to be <span class="gold-text">techy to start.</span></h2>
+    <p class="lead center">If you can use a smartphone, you can learn this. We start from the very basics, explain everything in plain words and walk with you, step by step, toward your first paid job. Your commitment is the only thing we ask for.</p>
+    <a class="btn" data-wa="general" href="#"><svg width="22" height="22"><use href="#wa"/></svg>Start my journey</a>
+  </div>
+</section>
+
+<!-- What you get -->
+<section>
+  <div class="wrap">
+    <div class="head center rv">
+      <div class="eyebrow">Inside the team</div>
+      <h2 class="h2">What you get when you join</h2>
+    </div>
+    <div class="grid4">
+      <div class="card glow rv"><div class="num">✦</div><h3>Weekly trainings</h3><p class="micro">Practical, step-by-step sessions you can apply the same day.</p></div>
+      <div class="card glow rv"><div class="num">✦</div><h3>Personal mentorship</h3><p class="micro">Direct guidance from me, not a recorded video and a goodbye.</p></div>
+      <div class="card glow rv"><div class="num">✦</div><h3>Weekly check-ins</h3><p class="micro">We review your progress together and plan your next move.</p></div>
+      <div class="card glow rv"><div class="num">✦</div><h3>A team that shows up</h3><p class="micro">People on the same journey, cheering your wins and pushing you forward.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- The name -->
+<section class="dark" style="overflow:hidden">
+  <svg class="net tl" aria-hidden="true"><use href="#net"/></svg>
+  <svg class="net br" aria-hidden="true"><use href="#net"/></svg>
+  <div class="wrap name-box rv">
+    <div class="eyebrow">Behind the name</div>
+    <img class="crown-hero" src="crown.png" alt="Gold crown">
+    <div>
+      <div class="wordmark gold-text">PLUTONEX</div>
+      <div style="color:var(--lilac);font-size:18px;margin-top:10px">(PLOO-toh-nex)</div>
+    </div>
+    <div class="roots">
+      <div class="root glow"><img class="crown-root" src="crown-sm.png" alt=""><b class="gold-text">PLUTUS</b><span class="micro">The Greek god of wealth</span></div>
+      <div class="root glow"><img class="crown-root" src="nexus.png" alt=""><b class="gold-text">NEXUS</b><span class="micro">The central connection</span></div>
+    </div>
+    <div class="rule"><i class="spark"></i></div>
+    <p class="lead center" style="font-family:'Playfair Display',serif;font-size:22px;font-style:italic;color:#fff">Wealth, built through connection. A network of wealth creators growing together and rising together.</p>
+  </div>
+</section>
+
+<!-- Values -->
+<section>
+  <div class="wrap">
+    <div class="head center rv">
+      <div class="eyebrow">What we stand for</div>
+      <h2 class="h2">The Plutonex standard</h2>
+    </div>
+    <div class="values">
+      <div class="v rv"><span class="gold-text cinzel">Growth</span><p class="micro">We celebrate progress, however small. Every step counts.</p></div>
+      <div class="v rv"><span class="gold-text cinzel">Connection</span><p class="micro">Your network is your net worth. We build it together.</p></div>
+      <div class="v rv"><span class="gold-text cinzel">Excellence</span><p class="micro">We do the work well, for our clients and for each other.</p></div>
+      <div class="v rv"><span class="gold-text cinzel">Legacy</span><p class="micro">We rise, then we reach back and lift the next person.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- More than money -->
+<section class="dark mtm" style="overflow:hidden">
+  <svg class="net tl" aria-hidden="true"><use href="#net"/></svg>
+  <svg class="net br" aria-hidden="true"><use href="#net"/></svg>
+  <div class="wrap">
+    <div class="head center rv">
+      <div class="eyebrow">More than money</div>
+      <h2 class="h2">You don't just earn here. <span class="gold-text">You grow.</span></h2>
+      <p class="lead center">Inside Plutonex, you grow in ways a salary never teaches you. These are the things you take with you for life.</p>
+    </div>
+    <div class="grid4">
+      <div class="card glow rv"><div class="num"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-9"/><path d="M12 12C12 8 9 5 5 5c0 4 3 7 7 7Z"/><path d="M12 14c0-3.5 2.6-6 6.5-6 0 3.5-2.6 6-6.5 6Z"/></svg></div><h3>Personal growth</h3><p class="micro">Build the discipline, mindset and confidence to keep going when it gets hard.</p></div>
+      <div class="card glow rv"><div class="num"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg></div><h3>Public speaking</h3><p class="micro">Learn to speak clearly and confidently, on calls, in meetings and in front of a room.</p></div>
+      <div class="card glow rv"><div class="num"><svg width="24" height="24"><use href="#nexus"/></svg></div><h3>Real connections</h3><p class="micro">Surround yourself with driven people who are going somewhere in life, just like you.</p></div>
+      <div class="card glow rv"><div class="num"><svg width="24" height="24"><use href="#crown"/></svg></div><h3>Leadership and team building</h3><p class="micro">Learn how to lead, support others and build a team of your own over time.</p></div>
+    </div>
+    <p class="mtm-quote rv">A skill can pay your bills. <span class="gold-text">Who you become builds your future.</span></p>
+  </div>
+</section>
+
+<!-- Founder -->
+<section class="founder">
+  <div class="wrap">
+    <div class="photo ring rv"><img src="sage.jpg" alt="Sage, Team Plutonex lead" loading="lazy"></div>
+    <div class="founder-copy rv">
+      <div class="eyebrow">Meet your team lead</div>
+      <h2 class="h2">Hi, I'm <span class="gold-text">Sage.</span></h2>
+      <p>My full name is Temiloluwa Aregbesola. I'm a freelance AI automation engineer, Top Rated Plus on Upwork, building systems for clients across different countries, all while studying Computer Science at OAU.</p>
+      <p>I didn't get here alone. The right skill and the right people changed everything for me. Plutonex is how I pass that on. When you message me, you're talking to me directly, and I'll help you figure out your best first step.</p>
+      <div class="pills"><span class="pill glow">Top Rated Plus on Upwork</span><span class="pill glow">AI Automation Engineer</span><span class="pill glow">Computer Science, OAU</span></div>
+      <div><a class="btn btn-purple" data-wa="general" href="#"><svg width="22" height="22"><use href="#wa"/></svg>Message me directly</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- Results + testimonials -->
+<section class="dark" id="results">
+  <div class="wrap">
+    <div class="head center rv">
+      <div class="eyebrow">Results</div>
+      <h2 class="h2">Proof, <span class="gold-text">not promises.</span></h2>
+      <p class="lead center">Client wins, first projects and real moments from inside the team, all in one short video.</p>
+    </div>
+
+    <!--
+      HOW TO ADD YOUR RESULTS VIDEO
+      Put the file in the "results" folder, then replace the <div class="rph">...</div> below with:
+      <video src="results/plutonex-results.mp4" poster="results/plutonex-results.jpg" controls playsinline preload="metadata"></video>
+      (The poster is an optional cover image shown before it plays.)
+    -->
+    <div class="results-feature rv">
+      <div class="rvideo ring">
+        <div class="rph"><span class="rplay"></span><b>Results video</b><small>[Your edited screenshots and clips go here]</small></div>
+      </div>
+      <div class="rlist">
+        <h3>What you'll see</h3>
+        <ul>
+          <li>Client reviews and job offers from team members</li>
+          <li>First projects: designs, videos, websites and automations</li>
+          <li>Moments from our trainings and team calls</li>
+          <li>Members sharing where they started and where they are now</li>
+        </ul>
+        <a class="btn" data-wa="general" href="#"><svg width="22" height="22"><use href="#wa"/></svg>I want results like these</a>
+      </div>
+    </div>
+    <p class="micro center" style="text-align:center;margin:18px auto 64px;color:#BFB2DA">Individual results. Not typical or guaranteed. Shared with permission.</p>
+
+    <div class="head center rv">
+      <div class="eyebrow">In their words</div>
+      <h2 class="h2">Real people. <span class="gold-text">Real first steps.</span></h2>
+    </div>
+    <div class="tgrid">
+      <div class="t glow rv"><span class="stars">★★★★★</span><p>“Before Plutonex, I <span class="ph">[situation]</span>. In <span class="ph">[timeframe]</span>, I <span class="ph">[first win]</span>. What helped most was <span class="ph">[specific thing]</span>.”</p><div class="who"><div class="av">A</div><div><b>[Name]</b><small>[City, role in team]</small></div></div></div>
+      <div class="t glow rv"><span class="stars">★★★★★</span><p>“<span class="ph">[Testimonial 2: where they started, what they learned, their first win]</span>”</p><div class="who"><div class="av">B</div><div><b>[Name]</b><small>[City, role in team]</small></div></div></div>
+      <div class="t glow rv"><span class="stars">★★★★★</span><p>“<span class="ph">[Testimonial 3: how the team and support made the difference]</span>”</p><div class="who"><div class="av">C</div><div><b>[Name]</b><small>[City, role in team]</small></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="wrap">
+    <div class="head center rv">
+      <div class="eyebrow">Your questions, answered</div>
+      <h2 class="h2">Before you message me</h2>
+    </div>
+    <div class="faq rv">
+      <details><summary>Do I need to pay anything to join?</summary><p>No. There's no registration fee and no hidden payment to join Team Plutonex. All we ask is that you show up and put in the work.</p></details>
+      <details><summary>Do I need experience?</summary><p>None at all. We start from the basics and build up, one step at a time.</p></details>
+      <details><summary>Can I combine this with school or a job?</summary><p>Yes, absolutely. Many of our members are students or have full-time jobs. The trainings and check-ins are built to fit around your schedule, so you can grow at your own pace without dropping what you already do.</p></details>
+      <details><summary>How much can I earn?</summary><p>That depends on your effort, your skill and your time. Some people earn more, some less, and some earn nothing. I'll show you exactly what the work involves before you decide anything.</p></details>
+      <details><summary>Which company is the business with?</summary><p>I'll walk you through everything on our intro call: the company, the products and how the business works. Nothing is hidden. It's just easier to explain properly in conversation.</p></details>
+      <details><summary>What happens after I message you?</summary><p>I'll reply personally, get to know where you're starting from and invite you to a short intro call if it feels like a good fit for both of us.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- Final CTA -->
+<section class="final dark">
+  <svg class="net tl" aria-hidden="true"><use href="#net"/></svg>
+  <svg class="net br" aria-hidden="true"><use href="#net"/></svg>
+  <div class="wrap rv">
+    <img class="crown-final" src="crown.png" alt="">
+    <h2>Your seat at the table <span class="gold-text"><em>is waiting.</em></span></h2>
+    <p>One message is all it takes to start. Tell me where you are and where you want to be, and we'll map out your first step together.</p>
+    <a class="btn" data-wa="general" href="#"><svg width="22" height="22"><use href="#wa"/></svg>Start your journey on WhatsApp</a>
+    <span class="micro">No experience needed. I reply to every message personally.</span>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <b class="cinzel gold-text" style="font-size:18px;letter-spacing:.18em">TEAM PLUTONEX</b>
+    <span>One Network. Infinite Wealth.</span>
+    <span style="max-width:640px">Results shared on this page are individual experiences and are not typical or guaranteed. Earnings depend on effort, skill and time.</span>
+  </div>
+</footer>
+
+<div class="sticky"><a class="btn" data-wa="general" href="#"><svg width="22" height="22"><use href="#wa"/></svg>Start my journey on WhatsApp</a></div>
+
+<script>
+// If a number is set (country code, no + or spaces, e.g. "2348012345678"),
+// each button opens WhatsApp with its own typed message.
+// Otherwise every button uses WA_LINK, which carries its own preset message.
+var WA_NUMBER = "";
+var WA_LINK = "https://wa.me/message/5QTHHALEK3QYJ1";
+
+var MESSAGES = {
+  general: "Hi Sage, I saw your page and I'd like to join Team Plutonex.",
+  builder: "Hi Sage, I saw your page. I'm starting with Learn and Earn and I'd like to learn a skill.",
+  accelerator: "Hi Sage, I saw your page. I already earn and I'm ready to Grow and Multiply."
+};
+var hasNumber = /^\d{8,15}$/.test(WA_NUMBER);
+document.querySelectorAll('[data-wa]').forEach(function (a) {
+  var msg = MESSAGES[a.getAttribute('data-wa')] || MESSAGES.general;
+  a.href = hasNumber ? "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(msg) : WA_LINK;
+  a.target = "_blank"; a.rel = "noopener";
+});
+
+// ---- Click tracking (Google Analytics 4) ----
+// Paste your Measurement ID (looks like "G-ABC123XYZ") below to switch tracking on.
+var GA_ID = "";
+if (/^G-[A-Z0-9]+$/.test(GA_ID)) {
+  var g = document.createElement('script'); g.async = true;
+  g.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+  document.head.appendChild(g);
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { dataLayer.push(arguments); };
+  gtag('js', new Date()); gtag('config', GA_ID);
+}
+// Every WhatsApp button reports which part of the page it was tapped from
+document.querySelectorAll('[data-wa]').forEach(function (a) {
+  var where = a.closest('.top') ? 'top_bar' : a.closest('.sticky') ? 'bottom_bar'
+    : (a.closest('section') && (a.closest('section').id || (a.closest('section').querySelector('.eyebrow') || {}).textContent || 'page')).toString().trim().toLowerCase().replace(/[^a-z0-9]+/g, '_');
+  where = { top: 'hero', no_catch: 'free_section', meet_your_team_lead: 'about_sage', page: 'final_section' }[where] || where;
+  a.setAttribute('data-where', where);
+  a.addEventListener('click', function () {
+    if (window.gtag) gtag('event', 'whatsapp_click', { button_location: where, route: a.getAttribute('data-wa'), transport_type: 'beacon' });
+  });
+});
+
+// Fade sections in as you scroll
+(function () {
+  var els = document.querySelectorAll('.rv');
+  if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  els.forEach(function (e) { io.observe(e); });
+  setTimeout(function () { els.forEach(function (e) { e.classList.add('in'); }); }, 4000);
+})();
+
+</script>
+</body>
+</html>
