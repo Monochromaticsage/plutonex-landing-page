@@ -297,6 +297,26 @@ body{background:#FFFFFF}
 footer{background:#FBF7EE;color:var(--muted);border-top:1px solid rgba(200,149,46,.35)}
 .sticky{background:rgba(255,255,255,.95);border-top:1px solid rgba(200,149,46,.45);box-shadow:0 -6px 24px rgba(60,30,110,.08)}
 .video.has-video{background:#F6EFDF}
+
+/* ===== Royal purple buttons and filled accents ===== */
+:root{--royal:#5B2BB5;--royal-hi:#7A4BD8;--royal-lo:#3A1A78;--royal-glow:rgba(91,43,181,.45)}
+.btn{color:#fff;background:linear-gradient(180deg,var(--royal-hi) 0%,var(--royal) 55%,var(--royal-lo) 100%);border:1px solid rgba(255,255,255,.35);
+  box-shadow:0 0 0 1px rgba(58,26,120,.25),0 0 26px var(--royal-glow),0 10px 24px -10px rgba(58,26,120,.7),inset 0 1px 0 rgba(255,255,255,.35)}
+.btn:hover{box-shadow:0 0 0 1px rgba(58,26,120,.3),0 0 40px rgba(91,43,181,.65),0 14px 30px -10px rgba(58,26,120,.8),inset 0 1px 0 rgba(255,255,255,.35)}
+.btn::after{background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.35) 45%,transparent 60%);background-size:250% 100%}
+.btn-purple{color:var(--royal);background:#FFFFFF;border:1.5px solid var(--royal);box-shadow:0 0 22px rgba(91,43,181,.22)}
+.btn-purple:hover{background:#F4EEFF;box-shadow:0 0 32px rgba(91,43,181,.35)}
+.num,.av{background:linear-gradient(180deg,var(--royal-hi),var(--royal-lo));color:#fff;box-shadow:0 0 18px var(--royal-glow)}
+.path .badge{background:#F1EAFD;color:var(--royal);border-color:rgba(91,43,181,.45)}
+.hero-light .free-badge{background:#F4EEFF;color:var(--royal-lo)}
+details[open]{border-color:rgba(91,43,181,.55);box-shadow:0 0 26px rgba(91,43,181,.2)}
+summary::after{color:var(--royal)}
+.eyebrow{color:var(--royal)}
+.dark .eyebrow{color:var(--royal)}
+.eyebrow::before{background:linear-gradient(90deg,transparent,var(--royal))}
+.eyebrow::after{background:linear-gradient(90deg,var(--royal),transparent)}
+.path li::before,.rlist li::before{background:var(--royal)}
+.tag{color:var(--royal)}
 </style>
 </head>
 <body>
